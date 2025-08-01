@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<head> 
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Jipambe na sisi </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href=script src="https://kit.fontawesome.com/08cf535303.js">
+    <script src="https://kit.fontawesome.com/08cf535303.js" crossorigin="anonymous"></script>
+</head>
+
+<body> 
+
+
+    <script src="script.jss"></script>
+
+    <section id="header">
+        <a href="#"> <img src="img/pamba.png.png" class="logo"
+            alt=""> </a>
+
+        <div>
+            <ul id="navbar">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#cart"><i class="fa-solid fa-bag-shopping"></i></a></li>
+                </ul>
+                
+            </div>
+        </section>
+
+        <section id="hero">
+            <h4>Hot sales</h4>
+            <h2>value deals</h2>
+            <h1>All products</h1>
+            <button>Shop Now</button>
+        </section>
+
+
+
+
+<section id="products" class="section-p1"> 
+  <h2>Featured products</h2>
+  <label for="vendor-filter">Filter by Vendor:</label>
+  <select id="vendor-filter" onchange="filterByVendor()">
+    <option value="all">All Vendors</option>
+    <option value="kirawa">Kirawa</option>
+    <option value="nairobi">Nairobi</option>
+    <option value="kiambu">Kiambu</option>
+    <option value="home">Home</option>
+  </select>
+
+  <div class="vendor-group" data-vendor="kirawa">
+    <h3>Kirawa</h3>
+    <div class="pro">
+      <img src="models/fineshyt1.1.jpg" alt="">
+      <div class="des">
+        <span>kirawa</span>
+        <h5>sun</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <h4>$100</h4>
+      </div>
+      <a href="#"><i class="fal fa-bag-shopping-cart"></i></a>
+    </div>
+  </div>
+
+  <div class="vendor-group" data-vendor="nairobi">
+    <h3>Nairobi</h3>
+    <div class="pro">
+      <img src="models/fineshyt2.jpg" alt="">
+      <div class="des">
+        <span>nairobi</span>
+        <h5>in white</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <h4>$80</h4>
+      </div>
+      <a href="#"><i class="fal fa-bag-shopping-cart"></i></a>
+    </div>
+    <div class="pro">
+      <img src="models/fineshyt2.jpg" alt="">
+      <div class="des">
+        <span>nairobi</span>
+        <h5>in white</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <h4>$80</h4>
+      </div>
+      <a href="#"><i class="fal fa-bag-shopping-cart"></i></a>
+    </div>
+  </div>
+
+  <div class="vendor-group" data-vendor="kiambu">
+    <h3>Kiambu</h3>
+    <div class="pro">
+      <img src="models/fineshyt3.jpg" alt="">
+      <div class="des">
+        <span>kiambu</span>
+        <h5>in stripes</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <h4>$60</h4>
+      </div>
+      <a href="#"><i class="fal fa-bag-shopping-cart"></i></a>
+    </div>
+  </div>
+
+  <div class="vendor-group" data-vendor="home">
+    <h3>Home</h3>
+    <div class="pro">
+      <img src="models/fineshyt4.jpg" alt="">
+      <div class="des">
+        <span>home</span>
+        <h5>in yellow</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <h4>$90</h4>
+      </div>
+      <a href="#"><i class="fal fa-bag-shopping-cart"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section-m1">
+  <h2>About Us</h2>
+  <p>Welcome to Jipambe na sisi! We connect you with top vendors for the best products and deals. Shop with confidence and style.</p>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section-m1">
+  <h2>Contact Us</h2>
+  <p>Email: info@jipambe.com | Phone: +254 700 000 000</p>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- Cart Section (placeholder) -->
+<section id="cart" class="section-m1">
+  <h2>Your Cart</h2>
+  <p>Your cart is currently empty.</p>
+</section>
+</body>
+<script src="script.js"></script>
+<script>
+function filterByVendor() {
+  var selected = document.getElementById('vendor-filter').value;
+  var groups = document.querySelectorAll('.vendor-group');
+  groups.forEach(function(group) {
+    if (selected === 'all' || group.getAttribute('data-vendor') === selected) {
+      group.style.display = 'block';
+    } else {
+      group.style.display = 'none';
+    }
+  });
+}
+</script>
+
+</body>
+</html>
